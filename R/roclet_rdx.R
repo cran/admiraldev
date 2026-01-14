@@ -125,6 +125,9 @@ roclet_process.roclet_rdx <- function(x, blocks, env, base_path) {
 #'
 #' @keywords internal
 transform_param <- function(block, rdx_permitted_values) {
+  if (length(block$call) >= 3 && block$call[[3]][[1]] == "R6::R6Class") {
+    return(block)
+  }
   # extract default values from the function definition
   if (length(block$call) >= 3) {
     defaults <- block$call[[3]][[2]]
@@ -465,9 +468,9 @@ capture_output <- function(expr, srcref = NULL, expected_cnds = NULL, env = call
     # ignore all conditions not belonging to the current call of capture_output()
     if (cnd_ext$call_nr != admiraldev_environment$capture_output_call_nr) next
     cnd <- cnd_ext$cond
-    message <- capture_message(try(rlang::cnd_signal(cnd)))
+    msg <- capture_message(try(rlang::cnd_signal(cnd)))
     # ignore empty messages, e.g., from cli
-    if (length(message) == 0) next
+    if (length(msg) == 0) next
     if (is.null(srcref)) {
       srcref <- expr_deparse(code)
     }
@@ -489,7 +492,7 @@ capture_output <- function(expr, srcref = NULL, expected_cnds = NULL, env = call
         class = "admiraldev-unexpected_cnd"
       )
     } else {
-      messages <- c(messages, message)
+      messages <- c(messages, msg)
     }
   }
   admiraldev_environment$capture_output_call_nr <- admiraldev_environment$capture_output_call_nr - 1
@@ -558,7 +561,9 @@ roxy_tag_rd.roxy_tag_examplex <- function(x, base_path, env) {
 
 #' @export
 merge.rd_section_examplex <- function(x, y, ...) {
-  stopifnot(identical(class(x), class(y)))
+  if (!identical(x$type, y$type)) {
+    cli_abort("Can't merge rd sections of different types: {.val {x$type}} and {.val {y$type}}")
+  }
   rd_section(
     x$type,
     list(
