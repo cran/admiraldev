@@ -20,7 +20,7 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Ben Straub \email{ben.x.straub@gsk.com}
+\strong{Maintainer}: Edoardo Mancini \email{edoardo.mancini@roche.com} (\href{https://orcid.org/0009-0006-4899-8641}{ORCID})
 
 Authors:
 \itemize{
@@ -29,9 +29,9 @@ Authors:
   \item Jeffrey Dickinson
   \item Ross Farrugia
   \item Fanny Gautier
-  \item Edoardo Mancini (\href{https://orcid.org/0009-0006-4899-8641}{ORCID})
   \item Gordon Miller
   \item Daniel Sjoberg (\href{https://orcid.org/0000-0003-0862-2018}{ORCID})
+  \item Ben Straub
   \item Stefan Thoma (\href{https://orcid.org/0000-0002-5553-9252}{ORCID})
 }
 
