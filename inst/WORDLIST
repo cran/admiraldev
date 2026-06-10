@@ -36,6 +36,7 @@ Quosure
 Quosures
 README
 RStudio
+Reformats
 Rimler
 Roclet
 Roxygen
@@ -57,6 +58,7 @@ advs
 ai
 anonymized
 behaviour
+changelog
 cmd
 codebase
 codeowner
@@ -78,6 +80,7 @@ linter
 lintr
 onboarding
 optionality
+parseable
 pharmaverse
 pkgs
 pre
@@ -101,3 +104,4 @@ useR
 vbump
 xxxx
 yyyyy
+md

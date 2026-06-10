@@ -17,7 +17,7 @@ knitr::opts_chunk$set(
 # #'
 # #' @caption Showcasing the second functionality of `fun()` (`arg2`)
 # #'
-# #' @info This is the detailed text for the first example.
+# #' @info This is the detailed text for the second example.
 # #'
 # #' @code
 # #'
