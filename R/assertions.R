@@ -615,6 +615,24 @@ assert_vars <- function(arg,
     )
   }
 
+  if (is.character(arg)) {
+    cli_abort(
+      message = message %||%
+        c(
+          paste(
+            "Argument {.arg {arg_name}} must be a list of {.cls symbol} created by {.fun exprs},",
+            "but is {.obj_type_friendly {arg}}."
+          ),
+          i = paste(
+            "Use {.fun admiral::chr2vars} to convert a character vector, e.g.",
+            "{.code chr2vars(c(\"USUBJID\", \"VISIT\"))}."
+          )
+        ),
+      class = c(class, "assert-admiraldev"),
+      call = call
+    )
+  }
+
   assert_list_of(
     arg,
     "symbol",
@@ -1745,7 +1763,7 @@ assert_one_to_one <- function(dataset,
                               call = parent.frame()) {
   assert_vars(vars1)
   assert_vars(vars2)
-  assert_data_frame(dataset, required_vars = expr_c(vars1, vars2))
+  assert_data_frame(dataset, required_vars = c(vars1, vars2))
 
   uniques <- unique(select(dataset, !!!vars1, !!!vars2))
   one_to_many <- uniques %>%
