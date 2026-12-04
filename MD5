@@ -1,6 +1,6 @@
-670c7aa5cc946fa445d4f6d7887f91fc *DESCRIPTION
+ac7e0e485e7ae67efcbb1528264113e6 *DESCRIPTION
 40c0cd7d7dc1f3f782527ed90f92f35a *NAMESPACE
-9fd24e50477eb8e0083fde034d9da00e *NEWS.md
+36c83c23a9959608ce5a2cf2154df447 *NEWS.md
 f57c501c092e102cf71e921e543fd03c *R/admiraldev-package.R
 c344e3472f54bb67b627baaf4dd70302 *R/admiraldev_environment.R
 f8d5726f760f4036752866752199f2e9 *R/assertions.R
@@ -16,12 +16,12 @@ f6072405369834d47f921016dc101f19 *R/lifecycle_admiral.R
 c8c9aad84c4076b2d221e8e25bc73910 *R/process_set_values_to.R
 224db094a4445c262703ef8e9396242f *R/quo.R
 8dfda698690c379b198f6cce3ea86d31 *R/quote.R
-01ffc3b36ad48e64454c5e102c0190c0 *R/roclet_rdx.R
+45b7c8da854a0ccad517313188a97dca *R/roclet_rdx.R
 aed1b89c05cb083e3d63967f7cddbaf9 *R/roxygen_helpers.R
 17b6a52bb11c53bec15a6bb8ae4e9a54 *R/tmp_vars.R
 5990acb11153c76ff4499126360f6580 *R/warnings.R
 3993e4a4d5ce083f72fdb9f90afeccf8 *R/what.R
-cf38d05f2a3489448b40947adbd7b087 *README.md
+08a57c7e8a1e7ccef05685819c7948f2 *README.md
 0d7d5e2734c4fc1bcb9732408b4907a0 *build/vignette.rds
 ffecffbe9df4d3c99543835446d8c25d *inst/WORDLIST
 46750e778a5cdb4d65c347f8e43df623 *inst/doc/admiraldev.R
@@ -73,7 +73,7 @@ a8e16e910e75e126a865592403429adb *man/assert_vars.Rd
 3337b7c198f568df6458a78a07f748cf *man/assert_varval_list.Rd
 ada23f48f761ba7d3e7e00e41dad7323 *man/backquote.Rd
 276f46587d17789869443f9ff4d023dc *man/capture_message.Rd
-481c11eb0eb0fa80975a2194298d7e83 *man/capture_output.Rd
+95db27ab3a3dc20ab02b010f530ed7ad *man/capture_output.Rd
 89041c76dd411c1fd3ae29cf4784e9de *man/contains_vars.Rd
 abe558ec075b79ad39d331d2e7821906 *man/convert_dtm_to_dtc.Rd
 a91726abbcceccb67db6f8298441924f *man/dataset_vignette.Rd
